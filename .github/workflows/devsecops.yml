@@ -54,7 +54,7 @@ jobs:
           EOF
 
       
-      # 4. Maven Build and SonarCloud SAST Scan
+      # 4. Maven Build and SonarCloud SAST Scan - this part is chaanged
       - name: SonarCloud SAST Scan
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
